@@ -1,0 +1,6 @@
+{
+  "name": "WatchTogether",
+  "description": "Watch synchronized videos in private rooms with real-time group chat and reactions",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
